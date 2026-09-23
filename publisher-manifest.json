@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "60ff810d4a2eb507f80feb94",
+  "owner": "hjvpjsxb",
+  "repo": "page-14ba69450c0828bc84e16c98",
+  "title": "昊熙星云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "14ba69450c0828bc84e16c98",
+      "a": "昊熙星云",
+      "b": "2027官方最新地址导航",
+      "entity": "昊熙星云",
+      "brand": "昊熙星云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "997a48763d41fcc13abbc9e0c160ba591ee61dc2040eb1599ba75891d5c93950",
+      "content": {
+        "primary_entity": "昊熙星云",
+        "keyword1": "昊熙星云",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，专注为跨境办公、流媒体与游戏场景提供网络加速服务。套餐按流量、设备数与线路等级划分，基础版适合个人轻量使用，旗舰版面向多设备与专线加速需求，团队版支持高带宽与定制路由。客户端覆盖 Windows、macOS、iOS 与 Android，按设备类型导入订阅即可开始使用。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选套餐",
+          "AI_HERO_INTRO": "昊熙星云面向需要稳定海外网络连接的用户，提供基础版、旗舰版与团队版三档订阅。选择时主要看每月流量、同时在线设备数和线路类型，再按客户端文档导入订阅配置即可使用。",
+          "AI_VISUAL_TITLE": "昊熙星云订阅加速",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线加速优化",
+          "AI_HIGHLIGHT_3": "支持多平台客户端导入订阅",
+          "AI_FEATURES_INTRO": "从设备数量、月流量和线路等级三个角度选择合适的订阅档位。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TITLE_1": "按设备数选版本",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台同时在线。",
+          "AI_FEATURE_TITLE_2": "按流量定档位",
+          "AI_FEATURE_TEXT_2": "每月 100GB、300GB 与 1000GB 三档流量，按日常用量挑选更合适。",
+          "AI_FEATURE_TITLE_3": "按周期享优惠",
+          "AI_FEATURE_TEXT_3": "基础版按年付 ¥150，旗舰版 ¥350，团队版 ¥850，年付比月付更划算。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，安装后导入订阅链接即可使用。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，流量与设备数依次递增，按需选择。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅导入，三步即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版或团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认使用设备系统与套餐支持的同时在线设备数，避免超出限制。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅链接，完成后即可连接使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对套餐更省心",
+          "AI_CLOSING_TEXT": "确认设备数与月流量后选定档位，按客户端文档导入订阅即可使用。",
+          "AI_FAQ_ANSWER_1": "基础版适合日常浏览与轻度流媒体，旗舰版多了 IPLC 专线与更多设备数，团队版则面向多设备高流量场景。",
+          "AI_FAQ_ANSWER_2": "三个套餐分别支持三台、五台和二十台设备同时在线，可先按常用设备数量来选。",
+          "AI_FAQ_ANSWER_3": "旗舰版包含 IPLC 专线游戏加速优化，对延迟较敏感的游戏与实时应用更友好。",
+          "AI_FAQ_ANSWER_4": "按月付费灵活，按年付可省去每月续费操作，长期使用也更容易控制成本。",
+          "AI_FAQ_ANSWER_5": "在客户端中导入订阅地址后拉取节点即可，具体步骤依设备对应的客户端文档操作。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版有什么区别？",
+          "AI_FAQ_QUESTION_2": "不同套餐支持多少台设备？",
+          "AI_FAQ_QUESTION_3": "旗舰版的 IPLC 专线适合什么场景？",
+          "AI_FAQ_QUESTION_4": "按月付和按年付怎么选？",
+          "AI_FAQ_QUESTION_5": "订阅导入后还需要做什么？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "qbhla.cn",
+    "host": "qbhla.cn"
+  },
+  "file_hashes": {
+    "index.html": "14a5e3ecee266ce8e62960f746e8b1f0d7c708b371b8abd00fe9eac2cd024a15",
+    "sitemap.xml": "c8277d7a6a4fd501aa8115d7a1e4f54b235a64572063f7eedf22327bc0f14ab8",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f4e7516dadc732849ff6a08a207f1e5b8093144122305fc3e4257baada7de6c9",
+    "robots.txt": "87087d99de93a5bd2e8ed53835673318b9be2df0ed1b0bfdd0976a843e5ffaca",
+    "9a0dd3b09f3dd348cda78f8ad925eb4f.txt": "00e6e46fc5d6e31d640f682bcb5b6585bb0950aa160842779fe8fe271b252ae7"
+  },
+  "revision": "0fef8320a2e5f5ca76178b62d34859806fe8de7fd29a29196514b9ddc27f7198"
+}
